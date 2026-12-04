@@ -1,0 +1,6 @@
+beautifulsoup4>=4.12
+lxml>=5.0
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+pytest>=8.0
