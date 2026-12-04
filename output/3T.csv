@@ -1,0 +1,30 @@
+﻿concepto,nota,2020,2019
+ACTIVO,,,
+Activo Circulante,,,
+"Efectivo, equivalentes de efectivo y efectivo restringido",,2667111,748088
+Clientes,4,4580252,7005560
+Partes Relacionadas,8,63900381,69902517
+Impuetos por recuperar,5,13187766,14581528
+Inventarios,6,72003667,44713081
+Pagos anticipados,,9342890,3288235
+Otros Activos a corto plazo,,16331464,8479922
+Total de Activo Circulante,,182013531,148718931
+Activo Largo Plazo,,,
+Otros activos intangibles,,70553458,82151245
+Impuesto a la utilidad diferido,10,20369394,20892643
+Total de Activo a Largo Plazo,,90922852,103043888
+"PROPIEDAD, PLANTA Y EQUIPO",,,
+MENOS: DEPRECIACIÓN ACUMULADA,,,
+Terrenos,,39561272,39561272
+Edificios,,103752303,104037009
+Construccion en proceso,,107429505,102591195
+Maquinaria y equipo,,30691448,30090620
+Equipo de transporte,,3339759,1965387
+Mobiliario y equipo de oficina,,489997,593815
+Equipo de cómputo,,386640,360595
+Herramientas,,0,84539
+Gastos de Instalacion,,14661316,14661316
+,,300312240,293945748
+(Menos) Depreciación acumulada,,48467769,41987328
+"Suma Propiedad, Planta y Equipo Neto",,251844471,251958420
+Total de Activo,,524780854,503721239

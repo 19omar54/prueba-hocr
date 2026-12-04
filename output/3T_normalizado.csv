@@ -1,0 +1,30 @@
+﻿concepto,nota,2020,2019,concepto_estandar
+ACTIVO,,,,
+Activo Circulante,,,,
+"Efectivo, equivalentes de efectivo y efectivo restringido",,2667111,748088,Efectivo y equivalentes
+Clientes,4,4580252,7005560,Clientes / cuentas por cobrar
+Partes Relacionadas,8,63900381,69902517,Cuentas por cobrar a partes relacionadas
+Impuetos por recuperar,5,13187766,14581528,Impuestos por recuperar
+Inventarios,6,72003667,44713081,Inventarios
+Pagos anticipados,,9342890,3288235,Pagos anticipados
+Otros Activos a corto plazo,,16331464,8479922,Activos intangibles y otros activos
+Total de Activo Circulante,,182013531,148718931,Total activo circulante
+Activo Largo Plazo,,,,
+Otros activos intangibles,,70553458,82151245,Activos intangibles y otros activos
+Impuesto a la utilidad diferido,10,20369394,20892643,Impuestos diferidos
+Total de Activo a Largo Plazo,,90922852,103043888,Total activo no circulante
+"PROPIEDAD, PLANTA Y EQUIPO",,,,
+MENOS: DEPRECIACIÓN ACUMULADA,,,,
+Terrenos,,39561272,39561272,"Propiedades, planta y equipo"
+Edificios,,103752303,104037009,"Propiedades, planta y equipo"
+Construccion en proceso,,107429505,102591195,"Propiedades, planta y equipo"
+Maquinaria y equipo,,30691448,30090620,"Propiedades, planta y equipo"
+Equipo de transporte,,3339759,1965387,"Propiedades, planta y equipo"
+Mobiliario y equipo de oficina,,489997,593815,"Propiedades, planta y equipo"
+Equipo de cómputo,,386640,360595,"Propiedades, planta y equipo"
+Herramientas,,0,84539,"Propiedades, planta y equipo"
+Gastos de Instalacion,,14661316,14661316,"Propiedades, planta y equipo"
+,,300312240,293945748,
+(Menos) Depreciación acumulada,,48467769,41987328,Depreciación acumulada
+"Suma Propiedad, Planta y Equipo Neto",,251844471,251958420,"Propiedades, planta y equipo"
+Total de Activo,,524780854,503721239,Total activo
